@@ -1,0 +1,6 @@
+{
+  "name": "Paktukang",
+  "description": "Platform Jasa Tukang Bangunan, Renovasi Rumah, Perbaikan Rumah, dan Maintenance Properti Profesional di Jawa Timur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
